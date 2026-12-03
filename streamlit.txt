@@ -6,3 +6,5 @@ imbalanced-learn
 plotly
 joblib
 openpyxl
+altair
+xlrd
